@@ -59,6 +59,22 @@ I found no named Bhele chief in Lesotho in the sources I could reach.
 | **Where found** | KwaZulu-Natal, **Mpumalanga** (for example the Ermelo area, from family accounts), Gauteng, **Eswatini**, and **Lesotho**. Family accounts online say the Nhlapo "came from Natal". |
 | **In Lesotho** | The **Morija Museum & Archives Hlubi project** interviewed **Mzamane Nhlapho** of **Butha-Buthe**. He recites the Nhlapho clan name and recalls *"a Nhlapho Chief who was installed in those days known as Mlambo."* The project's final report lists the Nhlapo among the groups who want their place in the **Hlubi** story recognised. |
 
+## 4a. Belo, son of Mohlakala — Ha Belo, Butha-Buthe
+
+A second interview from the same Morija Museum Hlubi project (Maqutu Phelo) names **Belo** as a person:
+
+- The **Bahlapho** (Nhlapho people) were ruled by **Mohlakala**, and Mohlakala's son was **Belo**.
+- The village **Ha Belo** in **Butha-Buthe** is named after him. It is also called **Ha Belo Matebeleng**
+  ("Ha Belo, at the place of the Nguni"), and some residents there are of Nguni ("Matebele") descent.
+- Together with the Mzamane Nhlapho interview (a Nhlapho chief named **Mlambo**), this places a **Nhlapho
+  chieftaincy in Butha-Buthe**, with Belo's name on the village.
+
+**How they ended up there:** the oral histories give the names, but the summaries I could see don't tell the
+journey. The most likely route, based on the wider history, is: a Natal Nguni group (Nhlapho, alongside the
+Hlubi and Bhele) → over the Drakensberg during the Lifaqane (1820s) → taken in by the Basotho in the north.
+Butha-Buthe was Moshoeshoe's first stronghold, and later the seat of **Molapo** and **Joel Molapo**, under whom
+Nguni incomers were given land. Under which chief Mohlakala or Belo was placed is **not yet confirmed**.
+
 ## 5. Bhele or Hlubi? Weighing the evidence
 
 | Points toward a **Bhele** link | Points toward a **Hlubi** (or Swazi) link |
@@ -96,6 +112,7 @@ descendants) is **unproven**. The nearest documented tie in Lesotho is to the **
 - Wikipedia, "Nhlapo" — https://en.wikipedia.org/wiki/Nhlapo
 - UCT Humanities, amaBhele history debate (2012) — https://humanities.uct.ac.za/node/340740
 - Morija Museum & Archives, Hlubi research — *Mzamane Nhlapho* interview summary — https://emandulo.apc.uct.ac.za/collection/Hlubi/Morija/summaries/MZAMANE_NHLAPHO_summary.pdf
+- Morija Museum & Archives, Hlubi research — *Maqutu Phelo* interview summary (Ha Belo) — https://emandulo.apc.uct.ac.za/collection/Hlubi/Morija/summaries/MAQUTU_PHELO_summary.pdf
 - Morija Museum & Archives, Hlubi research final report — https://emandulo.apc.uct.ac.za/collection/Hlubi/Morija/MMA_HlubiResearch_finalReport.pdf
 - N. Maxengana, *The History and Historiography of the amaMfengu* — https://emandulo.apc.uct.ac.za/collection/FHYA%20Depot/Theses%20and%20Dissertations/Maxengana_Thesis_post_May_2020.pdf
 - Ayliff & Whiteside, *History of the Abambo* — https://emandulo.apc.uct.ac.za/collection/FHYA%20Depot/Ayliff_Whiteside_History_of_the_Abambo_Generally_known_as_Fingos.pdf
