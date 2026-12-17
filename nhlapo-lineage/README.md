@@ -9,11 +9,13 @@ Lesotho, and on where the rest of them live today.
 > of the Basotho. Most of the others went south into the **Eastern Cape**, where they were counted among
 > the **amaMfengu**, or stayed in **KwaZulu-Natal**. Some are in **Eswatini**.
 >
-> **On Nhlapo:** the written sources I could reach **do not show that the Nhlapo are a Bhele clan**.
-> The Nhlapho praises are their own and don't overlap with the Mbhele praises. In Lesotho the Nhlapho are
-> recorded as one of the **Nguni groups tied to the Hlubi**, with a chief named **Mlambo** in the
-> Butha-Buthe area. If your family says it is "Nhlapo of the Bhele", that may be true, but it is family
-> tradition the sources here don't confirm or rule out (see §5).
+> **On Nhlapo and Belo:** **Belo** was a person, the son of the Nhlapho chief **Mohlakala** and grandson of
+> **Mlambo**. The village **Ha Belo (Matebeleng)** in Butha-Buthe is named after him. The Nhlapho's own
+> account, recorded by the Morija Museum in 2025, is that they went **Pietermaritzburg area → Mpizekazi near
+> Ermelo (Mpumalanga) → Lesotho**. They say they came **by Moshoeshoe's invitation**, not as Lifaqane
+> refugees: Mohlakala arrived around 1858 with Molapo's protection, and the family later settled at Ha Belo (§4a).
+> The same elders say the **Mbhele in Lesotho are Hlubi** (grandchildren of Langalibalele) who settled
+> under the Nhlapho. In other words, the Nhlapho and the Bhele/Mbhele are **different clans that live together** (§5).
 
 ---
 
@@ -57,42 +59,70 @@ I found no named Bhele chief in Lesotho in the sources I could reach.
 | **Spellings** | Nhlapo, Nhlapho; in Lesotho often **Hlapo**. |
 | **Clan praises (izithakazelo)** | *Sgegede, Mwelase, Nongombili, Mbonane* … and a river line, *wena mlambo ka-Mavundla*. Several versions circulate (credited to *Izithakazelo Nezibongo ZakwaZulu*), so families differ. |
 | **Where found** | KwaZulu-Natal, **Mpumalanga** (for example the Ermelo area, from family accounts), Gauteng, **Eswatini**, and **Lesotho**. Family accounts online say the Nhlapo "came from Natal". |
-| **In Lesotho** | The **Morija Museum & Archives Hlubi project** interviewed **Mzamane Nhlapho** of **Butha-Buthe**. He recites the Nhlapho clan name and recalls *"a Nhlapho Chief who was installed in those days known as Mlambo."* The project's final report lists the Nhlapo among the groups who want their place in the **Hlubi** story recognised. |
+| **In Lesotho** | The **Morija Museum & Archives Hlubi project** interviewed **Mzamane Nhlapho** of **Butha-Buthe**. He recites the Nhlapho clan name and recalls *"a Nhlapho Chief who was installed in those days known as Mlambo"*, at Mpizekazi near Ermelo in the 1840s. Mlambo's heir Mohlakala and Mohlakala's son Belo founded the Ha Belo chieftaincy (see §4a). |
 
 ## 4a. Belo, son of Mohlakala — Ha Belo, Butha-Buthe
 
-A second interview from the same Morija Museum Hlubi project (Maqutu Phelo) names **Belo** as a person:
+Source: two Morija Museum Hlubi Oral History Project interviews recorded at **Ha Belo, Butha-Buthe**
+(summaries by Mojalefa Koloko, September 2025). One is with **Mzamane Nhlapho** (born 1960), with Johanne Ndlovu
+adding detail. The other is with **Maqutu Phelo**, with Ndebele men of Ha Belo adding detail. This is what the
+community tells of itself. Where it differs from the written record, that is noted.
 
-- The **Bahlapho** (Nhlapho people) were ruled by **Mohlakala**, and Mohlakala's son was **Belo**.
-- The village **Ha Belo** in **Butha-Buthe** is named after him. It is also called **Ha Belo Matebeleng**
-  ("Ha Belo, at the place of the Nguni"), and some residents there are of Nguni ("Matebele") descent.
-- Together with the Mzamane Nhlapho interview (a Nhlapho chief named **Mlambo**), this places a **Nhlapho
-  chieftaincy in Butha-Buthe**, with Belo's name on the village.
+### The line of chiefs
 
-**How they ended up there:** the oral histories give the names, but the summaries I could see don't tell the
-journey. The most likely route, based on the wider history, is: a Natal Nguni group (Nhlapho, alongside the
-Hlubi and Bhele) → over the Drakensberg during the Lifaqane (1820s) → taken in by the Basotho in the north.
-Butha-Buthe was Moshoeshoe's first stronghold, and later the seat of **Molapo** and **Joel Molapo**, under whom
-Nguni incomers were given land. Under which chief Mohlakala or Belo was placed is **not yet confirmed**.
+**Mlambo** (Nhlapho chief at Mpizekazi) → **Mohlakala** (heir by the wife married to bear the heir) →
+**Belo** (Ha Belo is named after him) → **Chona** (died young, soon after being installed) → regency of his
+widow **'Mamazibuko**, who refused to remarry and ruled "for a long time". That is why the village is also
+called **Ha-'Mamazibuko**. Chona is believed to be buried in the chiefs' kraal at Ha Belo.
+
+### How the Bahlapho got to Ha Belo
+
+| Stage | What the elders say |
+|---|---|
+| **1. Natal** | "The Nhlaphos come from Natal in a place known as Pietermarizburg" (Mzamane Nhlapho). Maqutu Phelo names the place *Emashishini*. |
+| **2. Driven out** | Attacked by **Matiwane's amaNgwane** (Phelo adds "the Boers"), they moved east. |
+| **3. Mpizekazi, Mpumalanga** | They settled near **Ermelo**, where a Swati chief, **Dlamini**, took them in. A fight between Nhlapho and Swati herdboys over grazing became a war that the Nhlapho won, and *Mpizekazi* became Nhlapho territory. |
+| **4. Mlambo and Moshoeshoe** | Chief **Mlambo** is said to have advised Moshoeshoe on winning **Shaka's** friendship with gifts of ostrich and blue-crane feathers and skins. In thanks, Moshoeshoe invited Mlambo to "come and enjoy the milk of his cow", meaning land, roughly **from the Phuthiatsana to Khalong la Lithunya**. The elders also say **Moshoeshoe named his son Molapo after Mlambo**. |
+| **5. Mohlakala leaves (c. 1858)** | Mlambo was too old to go. When his older sons refused to accept the younger heir, **Mohlakala** left Mpizekazi with his followers to claim the promised land. The **Bakholokoe** attacked them on the way, and **Molapo** sent men to escort them. They settled at **Mashaeng near Ficksburg/Fouriesburg** (Nhlapho says about 1858). Phelo dates the arrival to the 1870s and places them at **Nkodo near Fouriesburg**, noting that Moshoeshoe had meanwhile given the land to Molapo. |
+| **6. The new border** | When the **Mohokare (Caledon)** became the border with the Free State (the Treaty of Aliwal North), the Nhlapho refused to live under the Boers and crossed into Lesotho: **Masaleng, Qalo, Matlakeng, Nqechane, Ha Mopeli**, and later **Sheshele and Motete**, bordering the **Makhoakhoa**. |
+| **7. Joel and Jonathan's feud** | Molapo's sons **Joel** and **Jonathan** quarrelled over the succession. Joel befriended Mohlakala, and the Bahlapho formed his fighting band, the **Likila** (from the Nguni *isagila*, "knobkerrie"). As a result, the Bahlapho were **pushed out of Leribe into Butha-Buthe**, with the **Lipelana** river as the boundary. |
+| **8. Ha Belo** | There, under Mohlakala and then his son **Belo**, the village of **Ha Belo Matebeleng** grew up. |
+
+### Their own view of "Matebele"
+Mzamane Nhlapho says the newcomers' long Zulu shields earned them the name *Mathebe-telele* ("long shields"),
+which became **Matebele**. He also says it is a "false narrative" that the Nhlapho came as Lifaqane refugees:
+"The Nhlapho people came here because they were invited by Moshoeshoe."
+
+### Caveats from the written record
+- **Molapo named after Mlambo:** Molapo was born around 1814, before Moshoeshoe had dealings with Shaka (1820s). Treat this as family tradition.
+- **Dates:** the two interviews disagree (c. 1858 versus the 1870s). The Aliwal North border dates from **1869**, and the Joel–Jonathan conflict peaked in the **1880s** (during and after the Gun War). This suggests the move to Butha-Buthe happened after about 1880.
+- **Mlambo's Moshoeshoe–Shaka role** isn't in Ellenberger as far as I know. It is the Nhlapho's own tradition.
+
+### Clans at Ha Belo today (as named in the interviews)
+Bahlapho (Nhlapho), Machenene, Mgemezulu, Maseko, Ndobela, Nzimande, Qindi, Ngonzo, Chabalala/Shabalala,
+Madonsela, Mgumeni, Msimanga, Mlangeni, Sibeko, Phungwaco, Tjele, Khumalo, Dlamini, Mashinini, Xindi, Ndlovu,
+and others. The elders count about 50 clans. The **Ndlovu** families came via the French mission at **Qalo**, and later
+Ha Mopeli and Hleoheng missions.
 
 ## 5. Bhele or Hlubi? Weighing the evidence
 
-| Points toward a **Bhele** link | Points toward a **Hlubi** (or Swazi) link |
+| Points toward a **Bhele** link | Points against |
 |---|---|
-| Same homeland area (Lenge / upper Thukela) and the same flight into Lesotho | The Lesotho oral-history project files the Nhlapho under the **Hlubi** |
-| The Bhele and Hlubi fought side by side, and families mixed | The Nhlapho praises (*Mwelase, Nongombili …*) share no names with the Mbhele praises (*Langa, Khuboni …*) |
-| Your family may remember it as Bhele | Strong Nhlapho presence in **Mpumalanga/Eswatini** suggests Swazi-area ties for some lines |
+| Both are Natal Nguni and live side by side in northern Lesotho | The Nhlapho praises (*Mwelase, Nongombili …*) share no names with the Mbhele praises (*Langa, Khuboni …*) |
+| Families have intermarried | The Ha Belo elders themselves treat the **Mbhele as Hlubi** ("the grandchildren of Langalibalele") who arrived later and were **ruled by the Nhlapho** |
+| | The Nhlapho trace their own route through **Mpumalanga (Ermelo)**, not Lenge |
 
-**Verdict:** the Nhlapo are a **Natal Nguni clan that came into Lesotho in the Lifaqane alongside the Bhele and Hlubi**.
-That much is well supported. Whether your Nhlapo line is **Bhele** in the strict sense (a house of Bhele's
-descendants) is **unproven**. The nearest documented tie in Lesotho is to the **Hlubi**.
+**Verdict:** **Nhlapho and Bhele/Mbhele are separate clans**. Their histories met in Lesotho, where the Nhlapho
+under Mohlakala and Belo were the senior Nguni house at Ha Belo, and Hlubi/Mbhele and Ngwane families settled
+under them. If your family is Nhlapo of Ha Belo, your line runs **Mlambo → Mohlakala → Belo**.
 
 ## 6. How to trace your own line
 
 1. **Write down your family's full izithakazelo / seboko.** If it includes *Mwelase, Sgegede, Nongombili*, you're in the
    main Nhlapho line. If it includes *Langa, Khuboni, Ntshangase*, it's the Mbhele/Bhele line.
-2. **Find the chief your family lived under.** In Butha-Buthe, ask about the **Mlambo** Nhlapho chieftaincy and the local
-   chief's office.
+2. **Find the chief your family lived under.** In Butha-Buthe, ask at the **Ha Belo (Ha-'Mamazibuko)** royal place,
+   the house of Mohlakala, Belo and Chona. For older roots, ask about **Mpizekazi near Ermelo**, Mpumalanga, where
+   Mlambo's other sons stayed.
 3. **Morija Museum & Archives** (Morija, Lesotho): ask for the **Hlubi research project** interviews, including
    *Mzamane Nhlapho*, and the final report. Copies are online in UCT's **Five Hundred Year Archive / Emandulo**
    (Hlubi collection, Morija sub-collection).
@@ -124,5 +154,5 @@ descendants) is **unproven**. The nearest documented tie in Lesotho is to the **
 - H. Patrick, *Tibongo Netinanatelo TemaSwati* — https://fhya.uct.ac.za/uploads/r/private-collections-hosted-by-the-fhya/7/3/7/737f98c5709584eab4369640baebf1b9b42429be5fcce47a9598d6692081c128/PATRICK_Tibongo_Netinanatelo_Temaswati_Swazi_Surnames_and_their_Praisenames.pdf
 - Ellenberger & Macgregor, *History of the Basuto* (1912) — https://commons.wikimedia.org/wiki/File:History_of_the_Basuto,_Ancient_and_Modern_WDL3269.pdf
 
-*Note: these notes were assembled from search-result summaries. The full texts of the Morija/Emandulo PDFs and
-Wikipedia could not be opened from the research environment, so quoted lines should be checked against the originals.*
+*Note: §4a is based on the full text of the two Morija interview summaries (read December 2026). The rest of
+these notes still rests partly on search-result summaries, and Wikipedia pages were not opened directly.*
